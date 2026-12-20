@@ -1,0 +1,75 @@
+{
+  "minecraft": {
+    "version": "1.21.11",
+    "manifest_sha1": "c31ecfe312733cd148b29153a67639c60c640b0f",
+    "accepted_manifest_sha1": [
+      "d32f85b7c52e3caab3d3235473d3918493d6b652"
+    ],
+    "accepted_manifest_note": "SKLauncher's copy of the 1.21.11 JSON on this PC names asset index 29 with sha1 5073ea58...; its client, server and mappings hashes equal the pinned JSON's. Mojang may republish more translation variants.",
+    "accepted_asset_index_sha1": [
+      "8afac1416c7faaa0194ed36da76d8b3edf0eed32",
+      "5073ea5874152050b454f2405f2eb4693067eb95"
+    ],
+    "accepted_asset_index_note": "The pinned 1.21.11 JSON names index 29 sha1 8afac141...; SKLauncher's republished JSON pairs index 29 with 5073ea58.... A launcher keeps one 29.json, whichever version JSON it read.",
+    "client_sha1": "ba2df812c2d12e0219c489c4cd9a5e1f0760f5bd",
+    "server_sha1": "64bb6d763bed0a9f1d632ec347938594144943ed",
+    "client_mappings_sha1": "031a68bebf55d824f66d6573d8c752f0e1bf232a",
+    "server_mappings_sha1": "5621e9253f05fd57872bbe7f8ddf5f9a7d525955",
+    "client_remapped_sha256": "686fb4b5e7fd6619e2d281cd2713ef52abb94718993ac88cf0db42e97dd077d4",
+    "server_game_sha256": "ec47239a8de246335e1d54f6ac319bd35641778eb4b6a6da06372840d02fcebc",
+    "server_remapped_sha256": "b4b28d507a22d6275e23fa2d7de9c914ad7268686d9be9cc26ecd010bf4ccec9",
+    "java_major": 21
+  },
+  "specialsource": {
+    "version": "1.11.6",
+    "url": "https://repo1.maven.org/maven2/net/md-5/SpecialSource/1.11.6/SpecialSource-1.11.6-shaded.jar",
+    "sha256": "afabcba81cd474c5b21abdfe1bbc3888f70a32e782c03bffe13510078fa45a26",
+    "note": "BSD-3; reads Mojang's ProGuard client.txt/server.txt directly with --srg-in; ASM 9.9.1 handles Java 21 classes."
+  },
+  "vineflower": {
+    "version": "1.12.0",
+    "url": "https://github.com/Vineflower/vineflower/releases/download/1.12.0/vineflower-1.12.0.jar",
+    "sha256": "1dfcfe974395734fa467ce620661c7623d05ba83670de0529b1fbd63ff548b9d"
+  },
+  "rea": {
+    "package": "rea-agents",
+    "version": "6.4.0"
+  },
+  "jadx_headless_mcp": {
+    "version": "0.7.1",
+    "url": "https://github.com/1013503897/jadx-headless-mcp/releases/download/v0.7.1/jadx-headless-mcp-0.7.1-all.jar",
+    "sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75"
+  },
+  "java_runtimes": {
+    "note": "Mojang's Java runtimes for the old server jars that make the datafix sample worlds (tools/datafix_worlds.py). A component a platform lacks falls back to java-runtime-gamma.",
+    "linux": {
+      "jre-legacy": {
+        "version": "8u202",
+        "manifest_url": "https://piston-meta.mojang.com/v1/packages/c529f68a6febc042e71835a579f44d55a3717c46/manifest.json",
+        "manifest_sha1": "c529f68a6febc042e71835a579f44d55a3717c46"
+      },
+      "java-runtime-alpha": {
+        "version": "16.0.1.9.1",
+        "manifest_url": "https://piston-meta.mojang.com/v1/packages/3bfc5fdcc28d8897aa12f372ea98a9afeb11a813/manifest.json",
+        "manifest_sha1": "3bfc5fdcc28d8897aa12f372ea98a9afeb11a813"
+      },
+      "java-runtime-beta": {
+        "version": "17.0.15",
+        "manifest_url": "https://piston-meta.mojang.com/v1/packages/4be835c1384c4bf1ebcb5c3bfe999ad2b1fe88ac/manifest.json",
+        "manifest_sha1": "4be835c1384c4bf1ebcb5c3bfe999ad2b1fe88ac"
+      },
+      "java-runtime-gamma": {
+        "version": "17.0.15",
+        "manifest_url": "https://piston-meta.mojang.com/v1/packages/71651340afda9fe593026fa7c56b1d9e2dbc1292/manifest.json",
+        "manifest_sha1": "71651340afda9fe593026fa7c56b1d9e2dbc1292"
+      }
+    },
+    "mac-os-arm64": {
+      "java-runtime-gamma": {
+        "version": "17.0.15",
+        "manifest_url": "https://piston-meta.mojang.com/v1/packages/e0c8d5ccfe8cfb38075ff1b7f6352d7b03fd7868/manifest.json",
+        "manifest_sha1": "e0c8d5ccfe8cfb38075ff1b7f6352d7b03fd7868"
+      }
+    }
+  }
+}
